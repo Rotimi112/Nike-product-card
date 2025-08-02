@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: pensis,sans-serif;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    background-color: rgba(255, 0, 0, 0.425);
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    height: 100vh;
+}
+.container{
+    width: 50%;
+    max-width: 500px;
+    background-color: #00000034;
+    border-radius: 15px;
+}
+.img-box{
+    overflow: hidden;
+    background-color: transparent;
+}
+.img-box img{
+    border-radius: 10px;
+    width: 100%;
+}
+h1{
+    color: #fff;
+    text-align: left;
+    padding: 10px;
+}
+.btn-1{
+    text-align: left;
+    margin-top: -15px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.btn-1 button{
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.btn-1 button:hover{
+    background-color: red;
+}
+ .text p1{
+color: #fff;
+    padding: 7px;
+    font-size: 20px;
+}
+.cart{
+    text-align: left;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    
+}
+ .cart p3{
+    color: #fff;
+    padding: 15px;
+   text-align: left;
+}
+.cart h2{
+    margin-bottom: -50px;
+    text-align: left;
+    padding: 15px;
+    color: #fff;
+}
+.cart button{
+    width: 45%;
+    background-color: rgba(255, 0, 0, 0.795);
+    margin-left: 50%;
+    color: #fff;
+    padding: 15px;
+    border-radius: 15px;
+     cursor: pointer;
+}
+.cart button:hover{
+    background-color:rgba(255, 0, 0, 0.493);
+}
